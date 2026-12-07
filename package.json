@@ -1,0 +1,39 @@
+{
+  "name": "@leozhang325/ds-harness-remote",
+  "version": "0.6.9",
+  "description": "P2P-based, end-to-end encrypted remote access to agent workspaces from web and mobile clients.",
+  "keywords": [
+    "remote-access",
+    "end-to-end-encryption",
+    "webrtc",
+    "workspace",
+    "agent"
+  ],
+  "author": "liguobao <lgb835485368@gmail.com>",
+  "license": "MIT",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "package.json"
+  ],
+  "agnes": {
+    "plugins": [
+      {
+        "name": "agh-harness-remote",
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools"
+        ]
+      }
+    ],
+    "provides": [
+      "tool"
+    ]
+  },
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  }
+}
